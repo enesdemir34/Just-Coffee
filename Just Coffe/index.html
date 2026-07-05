@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>Just Coffee</h2>
+    <nav>
+        <ul>
+            <li><a href="#anasayfa">Ana Sayfa</a></li>
+            <li><a href="#kahvesozlugu">Kahve Çeşitleri</a></li>
+            <li><a href="#ekipmanlar">Ekipmanlar</a></li>
+            <li><a href="#mekanlar">Mekanlar</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+            <li><button id="dark-mode-toggle" class="nav-btn" title="Gece/Gündüz Modu">🌙</button></li>
+            <li><a href="#sepet" id="cart-btn">🛒 Sepet (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero-section">
+    <div class="hero-content">
+        <h1>Nitelikli Kahvenin Dünyasına Hoş Geldiniz</h1>
+        <p>Unutulmayacak bir lezzet gezintisine çıkmanın tam vakti.</p>
+        <a href="#kahvesozlugu" class="hero-btn">Kahveleri Keşfet</a>
+    </div>
+</section>
+
+<section class="assistant-wrapper">
+    <div class="assistant-card">
+        <h2>☕ Kahve Seçim Asistanı</h2>
+        <p>Bugün damak zevkine uygun olanı bulalım:</p>
+        
+        <div class="assistant-buttons">
+            <button class="assistant-btn" data-taste="sert">Sert ve Yoğun</button>
+            <button class="assistant-btn" data-taste="eksi">Meyvemsi ve Ekşi</button>
+            <button class="assistant-btn" data-taste="sutlu">Yumuşak ve Sütlü</button>
+            <button class="assistant-btn" data-taste="tatli">Tatlı ve Aromalı</button>
+            <button class="assistant-btn" data-taste="soguk">Serin ve Ferah</button>
+        </div>
+        
+        <div id="assistant-result-box" class="assistant-result" style="display: none;">
+            <p id="assistant-suggestion-text"></p>
+        </div>
+    </div>
+</section>
+
+<main id="anasayfa">
+    <h2 class="category-title" id="kahvesozlugu">Espresso Çeşitleri</h2>
+    <section class="coffee-menu">
+        <article class="coffee-card">
+            <img src="kahveler/Espresso.jpeg" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Yoğun ve güçlü bir kahvedir. Çoğu kahve içeceğinin temelini oluşturur. Oldukça ince öğütülmüş kahvenin basınç ve su yardımıyla demlenmesinden elde edilir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Americano.jpeg" alt="Americano">
+            <h3>Americano</h3>
+            <p>Espressoya sıcak su eklenmesiyle elde edilir. Eklenen su ile espressonun yoğunluğu seyreltilir ve daha yumuşak bir içime sahiptir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Macchiato.jpeg" alt="Macchiato">
+            <h3>Macchiato</h3>
+            <p>Espresso üzerine az miktarda süt veya süt köpüğü eklenir. İtalyanca "Lekeli" anlamına da gelmektedir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Mocha.jpeg" alt="Mocha">
+            <h3>Mocha</h3>
+            <p>Espresso, çikolata şurubu ve buharda ısıtılmış süt ile yapılır. Çikolata severler için idealdir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Cortado.jpeg" alt="Cortado">
+            <h3>Cortado</h3>
+            <p>Espresso ve ılık sütün eşit oranda karıştırılmasıyla elde edilir. Kahve tadını kaybetmeden yumuşak bir içim arayanlar içindir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Spanish Latte.jpeg" alt="Spanish Latte">
+            <h3>Spanish Latte</h3>
+            <p>Yoğunlaştırılmış tatlı süt, normal süt ve espressonun buluşması. Hem sıcak hem soğuk olarak harika bir tatlı kahve alternatifidir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Flat White.jpeg" alt="Flat White">
+            <h3>Flat White</h3>
+            <p>Espresso ve mikro köpüklü sütün (microfoam) mükemmel dengesi. Latte'ye göre kahve tadı daha belirgindir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Ristretto.jpeg" alt="Ristretto">
+            <h3>Ristretto</h3>
+            <p>Espresso ile aynı miktarda kahve kullanılarak, daha az su ve daha kısa sürede demlenir. Çok daha yoğun ve tatlıdır.</p>
+        </article>
+    </section>
+
+    <h2 class="category-title">Filtre Kahve Çeşitleri</h2>
+    <section class="coffee-menu">
+        <article class="coffee-card">
+            <img src="kahveler/Filtre Kahve.jpeg" alt="Filtre Kahve">
+            <h3>Filtre Kahve</h3>
+            <p>Orta ince öğütülmüş kahve çekirdeklerinin sıcak su ile demlenmesiyle yapılır. Temiz ve dengeli bir içimi vardır.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/French Press.jpeg" alt="French Press">
+            <h3>French Press</h3>
+            <p>Kalın öğütülmüş kahve çekirdeklerinin sıcak su ile demlenmesi ve süzülmesiyle elde edilir. En kolay demleme yöntemlerinden birisidir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Chemex.jpeg" alt="Chemex">
+            <h3>Chemex</h3>
+            <p>Kalın filtre kağıdı ve özel cam demlik kullanılarak yapılan bir demleme yöntemidir. Berrak bir kahve sunar.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/V60.jpeg" alt="V60">
+            <h3>V60</h3>
+            <p>İnce filtre kağıdı ve özel V60 ekipmanı ile demlenen bir filtre kahve çeşididir. Aromaları çok net alırsınız.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/AeroPress.jpeg" alt="AeroPress">
+            <h3>AeroPress</h3>
+            <p>Hava basıncı kullanılarak kısa sürede demlenen bir kahvedir. Asiditesi düşük, gövdesi yüksek ve oldukça pürüzsüzdür.</p>
+        </article>
+    </section>
+
+    <h2 class="category-title">Soğuk Kahve Çeşitleri</h2>
+    <section class="coffee-menu">
+        <article class="coffee-card">
+            <img src="kahveler/Cold Brew.jpeg" alt="Cold Brew">
+            <h3>Cold Brew</h3>
+            <p>Kalın öğütülmüş kahvenin soğuk suyla beraber 24 saat demlenmesiyle hazırlanır. Asiditesi düşüktür.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Iced Latte.jpeg" alt="Iced Latte">
+            <h3>Iced Latte</h3>
+            <p>Buz, soğuk süt ve espresso ile hazırlanır. Sıcak havalarda en çok tüketilen içeceklerin başında gelir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Iced Americano.jpeg" alt="Iced Americano">
+            <h3>Iced Americano</h3>
+            <p>Buzlu su ve espresso ile yapılır. Sert kahve sevenlerin yaz aylarındaki vazgeçilmezidir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Frappuccino.jpeg" alt="Frappuccino">
+            <h3>Frappuccino</h3>
+            <p>Karışık, buzlu ve genellikle kremalı bir kahvedir. Tatlı krizleri için birebirdir.</p>
+        </article>
+        <article class="coffee-card">
+            <img src="kahveler/Nitro Cold Brew.jpeg" alt="Nitro Cold Brew">
+            <h3>Nitro Cold Brew</h3>
+            <p>Fıçı bira gibi nitrojen gazı basılarak musluktan servis edilen soğuk kahvedir. Kremamsı, köpüklü ve ipeksi bir dokusu vardır.</p>
+        </article>
+    </section>
+
+    <h2 class="category-title" id="ekipmanlar">Mağaza: Ekipmanlar</h2>
+    <section class="coffee-menu">
+        <article class="coffee-card store-card">
+            <img src="kahveler/Moka Pot.jpeg" alt="Moka Pot">
+            <h3>Moka Pot</h3>
+            <p>Ocak üstünde suyun buhar basıncıyla kahveyi demleyen geleneksel bir İtalyan ekipmanıdır.</p>
+            <button class="add-to-cart-btn" data-name="Moka Pot" data-price="450">Sepete Ekle (450 ₺)</button>
+            <a href="moka-pot.html" class="review-btn">Ürünü İncele</a>
+        </article>
+
+        <article class="coffee-card store-card">
+            <img src="kahveler/Picopresso.jpeg" alt="Picopresso">
+            <h3>Taşınabilir Espresso</h3>
+            <p>Doğa yürüyüşlerinde, kampta veya ofiste elektrik gerektirmeyen manuel pompalama sistemi.</p>
+            <button class="add-to-cart-btn" data-name="Picopresso" data-price="1250">Sepete Ekle (1.250 ₺)</button>
+            <a href="picopresso.html" class="review-btn">Ürünü İncele</a>
+        </article>
+    </section>
+
+    <section class="weekly-recipe">
+        <h2>Merak Edilen Affogato Yapımı: </h2>
+        <div class="video-container">
+            <video controls width="100%" style="height: 500px; object-fit: cover; border-radius: 8px;">
+                <source src="affogato.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+
+    <section class="location-section" id="mekanlar">
+        <h2 class="category-title">Şehrindeki En İyi Kahveciler</h2>
+        <div class="location-selector" style="text-align: center; margin-bottom: 30px;">
+            <p>İl seçerek manzaralı ve kaliteli kahvecileri keşfet!</p>
+            <select id="city-select" style="padding: 10px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; outline: none;">
+                <option value="seciniz">Şehir Seçiniz...</option>
+                <option value="istanbul">İstanbul</option>
+                <option value="antalya">Antalya</option>
+                <option value="izmir">İzmir</option>
+                <option value="ankara">Ankara</option>
+            </select>
+            <button id="find-places-btn" class="submit-btn" style="width: auto; padding: 10px 20px; margin-left: 10px;">Mekan Bul</button>
+        </div>
+        
+        <div id="places-container" class="coffee-menu"></div>
+    </section>
+</main>
+
+<section class="contact-section" id="iletisim">
+    <h2 class="category-title">Bize Ulaşın / Önerilerinizi Paylaşın</h2>
+    <div class="form-container">
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="isim">Adınız Soyadınız:</label>
+                <input type="text" id="isim" name="isim" placeholder="Örn: Enes Demir" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-posta Adresiniz:</label>
+                <input type="email" id="email" name="email" placeholder="Örn: kahve@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="mesaj">İstek ve Önerileriniz:</label>
+                <textarea id="mesaj" name="mesaj" rows="5" placeholder="Sitemize neler ekleyelim? Ne gibi önerileriniz var?" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Gönder</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Just Coffee. Tüm hakları saklıdır.</p>
+    <p>Kahve tutkunları için...</p>
+</footer>
+<div class="overlay" id="cart-overlay"></div>
+<div class="sidebar" id="cart-sidebar">
+    <div class="sidebar-header">
+        <h2>Sepetim</h2>
+        <button class="close-btn" id="close-cart-btn">&times;</button>
+    </div>
+    <div class="sidebar-content" id="cart-items-container">
+        <p style="text-align:center; margin-top:20px; color:#777;">Sepetiniz henüz boş.</p>
+    </div>
+    <div class="sidebar-footer">
+        <div class="cart-total">Toplam: <span id="cart-total-price">0</span> ₺</div>
+        <button class="submit-btn" id="checkout-btn" style="width:100%; margin-top:15px; background-color:#2e8b57;">Güvenli Ödeme Yap</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ödeme Yap - Just Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2>Just Coffee</h2>
+    <nav>
+        <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="index.html#ekipmanlar">Ekipmanlar Alışverişe Dön</a></li>
+            <li><button id="dark-mode-toggle" class="nav-btn" title="Gece/Gündüz Modu">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+<main style="padding: 40px 20px; max-width: 1100px; margin: 0 auto;">
+    <h2 class="category-title">Güvenli Ödeme Noktası</h2>
+    <div class="checkout-container">
+        <div class="checkout-form-box">
+            <h3>Teslimat ve Kart Bilgileri</h3>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label>Adınız Soyadınız</label>
+                    <input type="text" required placeholder="Örn: Enes Demir">
+                </div>
+                <div class="form-group">
+                    <label>Teslimat Adresi</label>
+                    <textarea rows="3" required placeholder="Açık adresinizi yazınız..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Kart Numarası</label>
+                    <input type="text" maxlength="16" required placeholder="0000 0000 0000 0000">
+                </div>
+                <div style="display: flex; gap: 15px;">
+                    <div class="form-group" style="flex: 1;">
+                        <label>Son Kullanma</label>
+                        <input type="text" placeholder="AA/YY" required>
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>CVC</label>
+                        <input type="text" maxlength="3" placeholder="000" required>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn" style="width: 100%; margin-top: 15px; background: #2e8b57;">Siparişi Tamamla</button>
+            </form>
+        </div>
+
+        <div class="checkout-summary-box">
+            <h3>Sipariş Özeti</h3>
+            <div id="checkout-items"></div>
+            <hr style="border: 0; border-top: 1px solid #ccc; margin: 15px 0;">
+            <div style="font-size: 22px; font-weight: bold; text-align: right; color:#2e8b57;">
+                Toplam: <span id="checkout-total">0</span> ₺
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
